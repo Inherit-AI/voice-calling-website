@@ -1,5 +1,7 @@
 import type { NextConfig } from "next";
 
+const repoName = "voice-calling-website";
+
 const nextConfig: NextConfig = {
   /* config options here */
   cacheComponents: true,
@@ -11,6 +13,11 @@ const nextConfig: NextConfig = {
         as: "*.css",
       },
     },
+  },
+  output: "export",
+  basePath: `/${repoName}`,
+  images: {
+    unoptimized: true,
   },
 };
 
