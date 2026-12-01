@@ -1,26 +1,10 @@
 import type { NextConfig } from "next";
 
-const repoName = "voice-calling-website";
-
 const nextConfig: NextConfig = {
-  /* config options here */
-  cacheComponents: true,
-  partialPrefetching: true,
-  turbopack: {
-    rules: {
-      "*.css": {
-        loaders: ["@tailwindcss/turbopack"],
-        as: "*.css",
-      },
-    },
-  },
   output: "export",
-  basePath: `/${repoName}`,
+  trailingSlash: true,
   images: {
     unoptimized: true,
-  },
-  experimental: {
-    ppr: false,
   },
 };
 
